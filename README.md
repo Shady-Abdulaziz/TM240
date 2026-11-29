@@ -18,7 +18,7 @@ All lecture slides (PDF) are in the [Lectures](Lectures) folder.
 | 2 | [Lect02(Basic primitives)](Lectures/Lect02%28Basic%20primitives%29.pdf) |
 | 3 | [Lect03(Complex shapes)](Lectures/Lect03%28Complex%20shapes%29.pdf) |
 | 4 | [Lect04(Geometric transformations)](Lectures/Lect04%28Geometric%20transformations%29.pdf) |
-| 5 | [Lect05(clipping and text)](Lectures/Lectures/Lect05%28clipping%20and%20text%29.pdf) |
+| 5 | [Lect05(clipping and text)](Lectures/Lect05%28clipping%20and%20text%29.pdf) |
 | 6 | [Lect06(Shape Rendering)](Lectures/Lect06%28Shape%20Rendering%29.pdf) |
 | 7 | [Lec07(Image processing)](Lectures/Lec07%28Image%20processing%29.pdf) |
 | 8 | [Lec08(Animation)](Lectures/Lec08%28Animation%29.pdf) |
