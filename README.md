@@ -10,19 +10,21 @@ Lecture slides and Java lab projects for the course. Each lab is a small Java 2D
 
 ## Lectures
 
+All lecture slides (PDF) are in the [Lectures](Lectures) folder.
+
 | # | Lecture |
 |---|---|
-| 1 | [Lect01(Introduction-graphics skeleton)](Lect01%28Introduction-graphics%20skeleton%29.pdf) |
-| 2 | [Lect02(Basic primitives)](Lect02%28Basic%20primitives%29.pdf) |
-| 3 | [Lect03(Complex shapes)](Lect03%28Complex%20shapes%29.pdf) |
-| 4 | [Lect04(Geometric transformations)](Lect04%28Geometric%20transformations%29.pdf) |
-| 5 | [Lect05(clipping and text)](Lect05%28clipping%20and%20text%29.pdf) |
-| 6 | [Lect06(Shape Rendering)](Lect06%28Shape%20Rendering%29.pdf) |
-| 7 | [Lec07(Image processing)](Lec07%28Image%20processing%29.pdf) |
-| 8 | [Lec08(Animation)](Lec08%28Animation%29.pdf) |
-| 9 | [Lec09(Animation appications and Printing)](Lec09%28Animation%20appications%20and%20Printing%29.pdf) |
-| 10 | [Lec10(Splines)](Lec10%28Splines%29.pdf) |
-| 11 | [Lec11(Fractals)](Lec11%28Fractals%29.pdf) |
+| 1 | [Lect01(Introduction-graphics skeleton)](Lectures/Lect01%28Introduction-graphics%20skeleton%29.pdf) |
+| 2 | [Lect02(Basic primitives)](Lectures/Lect02%28Basic%20primitives%29.pdf) |
+| 3 | [Lect03(Complex shapes)](Lectures/Lect03%28Complex%20shapes%29.pdf) |
+| 4 | [Lect04(Geometric transformations)](Lectures/Lect04%28Geometric%20transformations%29.pdf) |
+| 5 | [Lect05(clipping and text)](Lectures/Lectures/Lect05%28clipping%20and%20text%29.pdf) |
+| 6 | [Lect06(Shape Rendering)](Lectures/Lect06%28Shape%20Rendering%29.pdf) |
+| 7 | [Lec07(Image processing)](Lectures/Lec07%28Image%20processing%29.pdf) |
+| 8 | [Lec08(Animation)](Lectures/Lec08%28Animation%29.pdf) |
+| 9 | [Lec09(Animation appications and Printing)](Lectures/Lec09%28Animation%20appications%20and%20Printing%29.pdf) |
+| 10 | [Lec10(Splines)](Lectures/Lec10%28Splines%29.pdf) |
+| 11 | [Lec11(Fractals)](Lectures/Lec11%28Fractals%29.pdf) |
 
 ## Labs
 
